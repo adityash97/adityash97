@@ -18,7 +18,6 @@
 - 🔭 Currently working as **Software Developer**
 - 🌱 Expanding expertise in **Artificial Intelligence & Machine Learning**
 - 💬 Ask me about **Python, Django, ORM, SQL, Vue, React, LangChain, LangGraph**
-- 📫 Reach me at **adityash212@gmail.com**
 - 📕 Blogs: **https://medium.com/@adityash97**
 
 ---
