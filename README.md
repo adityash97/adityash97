@@ -34,13 +34,9 @@
 <img src="https://cdn-icons-png.flaticon.com/512/5968/5968906.png" height="45"/>
 </a>
 
-<a href="https://www.hackerrank.com/adityash212" target="_blank">
-<img src="https://cdn.worldvectorlogo.com/logos/hackerrank.svg" height="45"/>
-</a>
 
-<a href="https://www.codechef.com/users/adityash97" target="_blank">
-<img src="https://cdn.worldvectorlogo.com/logos/codechef.svg" height="45"/>
-</a>
+
+
 </p>
 
 ---
