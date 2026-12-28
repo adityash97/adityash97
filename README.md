@@ -56,4 +56,4 @@ Backend      : Python, Django, DRF, Flask
 Frontend     : Vue.js, React.js, JavaScript
 Database     : PostgreSQL, MySQL, MongoDB
 AI Stack     : LangChain, LangGraph, Machine Learning
-Dev Tools    : Git, Linux, VS Code
+Dev Tools    : Git,CI/CD, Linux, VS Code
